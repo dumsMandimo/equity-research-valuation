@@ -24,7 +24,7 @@ plt.xlabel("Date")
 plt.ylabel("Share Price (USD)")
 plt.legend()
 plt.grid(True, alpha=0.3)
-plt.tight_layout()
+plt.tight_layout() 
 
 plt.savefig(output_path / "historical_share_price.png", dpi=300)
 plt.show()
@@ -44,7 +44,7 @@ plt.ylabel("Share Price (USD)")
 plt.legend()
 plt.grid(True, alpha=0.3)
 plt.tight_layout()
-
+ 
 plt.savefig(output_path / "moving_averages.png", dpi=300)
 plt.show()
 plt.close()
